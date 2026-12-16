@@ -124,10 +124,10 @@
     "givenName": "Amey",
     "familyName": "Thakur"
   },
-  "version": "1.0.0",
-  "softwareVersion": "1.0.0",
+  "version": "1.1.0",
+  "softwareVersion": "1.1.0",
   "datePublished": "2026-09-01",
-  "dateModified": "2026-09-01",
+  "dateModified": "2026-12-16",
   "operatingSystem": [
     "Any",
     "Web browser"

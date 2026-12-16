@@ -1,6 +1,6 @@
 {
   "name": "gesture-fx",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Gesture-triggered camera effects in the browser. Flip your hand and the recording glitches, with no server, no upload and no manual editing.",
   "keywords": [
     "gesture-recognition",

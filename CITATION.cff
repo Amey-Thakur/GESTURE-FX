@@ -78,8 +78,8 @@ keywords:
   - ameyarc
 
 license: MIT
-version: 1.0.0
-date-released: '2026-09-01'
+version: 1.1.0
+date-released: '2026-12-16'
 identifiers:
   - type: other
     value: "arXiv:2609.13269"
